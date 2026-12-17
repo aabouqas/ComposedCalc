@@ -1,4 +1,4 @@
-# ComposedCalc
+# Composed Calc
 
 ComposedCalc is a modern, lightweight Android calculator application built with Jetpack Compose and Material Design 3. It offers a clean interactive UI for mathematical expression evaluation.
 
