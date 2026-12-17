@@ -76,8 +76,3 @@ ComposedCalc/
    ./gradlew installDebug
    ```
 
----
-
-## License
-
-Distributed under the MIT License.
