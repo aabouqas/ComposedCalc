@@ -25,14 +25,6 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-//@Keep
-//@Serializable
-//data object Calculator
-//
-//@Keep
-//@Serializable
-//data object History
-
 sealed interface Screen {
     data object Calculator : Screen
     data object History : Screen
