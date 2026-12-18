@@ -39,7 +39,7 @@ import dev.eledrissi.composedcalc.modules.getHistory
 import kotlin.collections.mutableListOf
 
 @Composable
-fun HistoryScreen(onBackClicked: () -> Boolean) {
+fun HistoryScreen(onBackClicked: () -> Unit) {
     var histories by remember { mutableStateOf(mutableListOf<HistoryItem>()) }
     val context = LocalContext.current
     LaunchedEffect(Unit) {
