@@ -70,23 +70,22 @@ fun AppNavigation() {
                     animationSpec = tween(250)
                 )
             },
-            entryProvider = { screen ->
-                when (screen) {
-                    is Screen.Calculator -> NavEntry(screen) {
-                        CalculatorScreen {
-                            backStack.add(Screen.History)
+        ) { screen ->
+            when (screen) {
+                is Screen.Calculator -> NavEntry(screen) {
+                    CalculatorScreen {
+                        backStack.add(Screen.History)
 
-                        }
                     }
+                }
 
-                    is Screen.History -> NavEntry(screen) {
-                        HistoryScreen {
-                            backStack.removeLastOrNull()
-                        }
+                is Screen.History -> NavEntry(screen) {
+                    HistoryScreen {
+                        backStack.removeLastOrNull()
                     }
                 }
             }
-        )
+        }
     }
 }
 
